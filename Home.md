@@ -1,18 +1,40 @@
-Welcome to the 387_final_phpoc wiki!
+# Welcome to the 387_final_phpoc wiki!
 
-Introduction of PHPoc shield 2:
+On this page, I will introduce PHPoc shield 2 and the goal of this project. 
+I will then walk you through how you can rebuild this project, including the Arduino circuit, the step-by-step execution and compilation of the code, and the description of the software and hardware. I will also include the difficulties that I met and tasks that I failed to do during the final project. 
 
-Introduction of this project:
 
-Implementation and calibration of PHPoc Shield
+# Introduction of PHPoc shield 2:
+PHPoC Shield 2 (P4S-348 R2) can connect Arduino to the internet. It looks like a "hat" on Arduino since it has 32 needles sticking out and goes into the 32 I/O's of Arduino perfectly. This is a schematic of how the Arduino and the PHPoC Shield 2 connected: 
+PHPoC Shield 2 allows users to use the NET remotely (wifi) and locally (Ethernet). It has (list all I/O names)...The demonstration graph is presented: 
+PHPoC Shield 2 has an SPI interface and uses it to communicate with Arduino. It is also equipped with an embedded Web server, WebSocket server, and a PHPoC interpreter. This project will be largely built on WebSocket Server. The WebSocket Server makes it possible for us to create real-time controlled games in this project. It is also embedded with applications that allow us to initiate and change the web settings before implementation. 
 
-Re-creation of an existing project (Game 1)
+# Introduction of this project:
+The original proposal of this project is to use PHPoC shield 2 to achieve gaming purposes on any smart device that can connect to wifi. To start, I will calibration the PHPoc shield 2 (connected on Arduino) to create a wifi connection when provided power. After calibration, the name and the password should both be personalized and it should be able to be seen on any smart device. Secondly, I will get access to the embedded codes on the PHPoc shield 2 chip using _phpoc debugger_. After, I will upload an existing program. After writing Arduino code and the circuit to connect the output of the sensors (four buttons) to phpoc shield, it should be able to run the gaming program on any device with a wifi connection. After the successful implementation, I will create two more games using javascript and upload them to the PHPoC shield. 
 
-Edition to create a new game:
+## The original game: 
+The original game found online is two-player brick tennis. Players get points when the opponent fails to catch the ball. This game also provides two automatic bricks in the middle that will add randomness and difficulty to the game. The ball will be bounced in the opposite direction when hit any objects. The demonstration is posted here: 
 
-Build another new game:
+## The first game:
+The first game I created is largely based on the original game. I edited the code largely to present the game in a different way. First of all, I change the general rules of the game. The two players are now in charge of two "tennis bats" instead of one. The blue player will be in charge of the left and right bricks and the green player will be in charge of the up and down bricks. Secondly, I change the original two obstacles into three. The challenge of this part is adding new bricks and assigns the controls differently. Although the task seems to be limited, this gaming design allows me to study the existing functions in the existing program and thus helping me write another game on my own. The scoring is also essential in this change. The demonstration is posted here: 
 
-Conclusion
+## The second game:
+The second game that I created is more original. This is a one-player game, and the player's goal is to control the ball and make sure it does not touch any bricks that keep falling down. Originally, the player will see a red ball in the middle of the screen, the seven bricks are in the air. The bricks will fall at a constant speed. Every time a brick reaches the bottom of the screen, the player will get a +1 in their score since they successfully avoided the brick until it disappears. Also, when a brick disappears, a new brick will appear at the top, and the position is random. Every time the player gets 10 points, he/she will gain +1 at the level, meaning that the bricks will speed up a little. The ball's speed will be incremented as well since the goal is to challenge the reflection speed of the player rather than making the game impossible. Every time the player is hit by a brick, the score will be zero, the player will lose one life, and the level will be down by one (unless the level is one already). If the player loses all his "lives" (he/she originally has 10 lives), he will go back to level one, having zero scores, and re-gain his/her ten lives. If the ball hits the edge of the screen, the player will be bounced back a little and will not be able to move further. The demonstration is posted: 
 
-Demonstration Link:
+# Implementation and calibration of PHPoc Shield
+
+# Re-creation of an existing project (Game 1)
+
+# Edition to create a new game:
+
+# Build another new game:
+
+# Conclusion
+
+# failed attempts
+
+# Demonstration Link:
 https://www.youtube.com/watch?v=sGPNvT0oH4Y
+
+# Referrence: 
+1. https://www.phpoc.com/phpoc_shield.php
