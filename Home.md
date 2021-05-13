@@ -128,8 +128,10 @@ Use the same circuit as above and use the same .ino code in Arduino. The only di
 During this project, besides the successful attempts that I made here, I also tried other things. The main two branches that I failed are listed below: 
 
 1. write PHPoC library on my own
+   I was going for this attempt until I found that this is redundant since there exists Phpoc.h in arduino. I ended up using it directly. 
 
 2. use PS4 controllers to control the game
+   The PS$ controller process information remotely, and unfortunatly not through wifi. A PS2 controller might work but I ran into several stores and they do not sell ps2 controllers any more. 
 
 # Demonstration Link:
 https://www.youtube.com/watch?v=sGPNvT0oH4Y
