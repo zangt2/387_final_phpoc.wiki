@@ -110,6 +110,8 @@ In this section, we will run the giving project online. The step-by-step instruc
 
 ## connect the sensor to PHPoC
 Built the following circuit:
+![circui_diagram](https://github.com/zangt2/387_final_phpoc/blob/main/graphs/circuit.jpg)
+
 Note that you have to connect to the same ports on Arduino as shown in the picture. 
 Open Arduino IDE 1.8.14. Download the "387_Selina_arduino_code.ino" and use Arduino ID to compile and run it. 
 Open serial printer on Arduino, and you will see the address that we need for now. 
