@@ -32,15 +32,18 @@ You need to first connect the PHPoC Shield to Arduino. The demonstration picture
 
 ## put the USB wifi (comes with the package) on the PHPoc Shield. The demonstration picture is:
 
-## push the setup button once
+## push the setup button once. The demonstration picture is:
 
-## connect to the wifi with your phone
+## connect to the wifi with your phone. The wifi should start with PHPoC. The demonstration picture is:
 
-## change the name and password 
+## change the name and password. The demonstration picture is:
 
-## download PHPoC debugger
+## download PHPoC debugger. The demonstration picture is:
 
-##
+## Connect the PHPoC debugger to your PHPoC shield:
+
+## Upload the existing files
+for this run, we will upload the file with the name. The demonstration picture is:
 
 # Re-creation of an existing project (Game 1)
 
