@@ -56,6 +56,8 @@ You need to first connect the PHPoC Shield to Arduino. The demonstration picture
 
 ## connect your Arduino to your computer (supplying it with power). The demonstration picture is:
 
+## connect your shield to your computer. The demonstration picture is:
+
 ## put the USB wifi (comes with the package) on the PHPoc Shield. The demonstration picture is:
 
 ## push the setup button once. The demonstration picture is:
