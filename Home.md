@@ -43,9 +43,13 @@ You need to first connect the PHPoC Shield to Arduino. The demonstration picture
 ## Connect the PHPoC debugger to your PHPoC shield:
 
 ## Upload the existing files
-for this run, we will upload the file with the name. The demonstration picture is:
+for this run, we will upload the file with the name "phpoc_shield_code__remote_game_php_.php". The demonstration picture is:
 
 # Re-creation of an existing project (Game 1)
+In this section, we will run the giving project online. The step-by-step instruction is provided. 
+
+## connect the sensor to PHPoC
+Open Arduino IDE 1.8.14. Download the "387_Selina_arduino_code.ino" and use Arduino ID to compile and run it. The demonstration picture is:
 
 # Edition to create a new game:
 
