@@ -90,25 +90,44 @@ change the name and password. The name is at "SSID" and the password is at "Shar
 
 ## download PHPoC debugger. 
 The demonstration picture is:
+![initial look](https://github.com/zangt2/387_final_phpoc/blob/main/graphs/phpocdebugger/step0.png)
 
 Connect the PHPoC debugger to your PHPoC shield:
+follow this step to connect to the PHPoC shield:
+![connect_to_device](![initial look](https://github.com/zangt2/387_final_phpoc/blob/main/graphs/phpocdebugger/step1.png))
+
+After successful connection, the view should be similar to this:
+![view](![initial look](https://github.com/zangt2/387_final_phpoc/blob/main/graphs/phpocdebugger/step2.png))
 
 ## Upload the existing files
 for this run, we will upload the file with the name "phpoc_shield_code__remote_game_php_.php". The demonstration picture is:
+![Upload files](![initial look](https://github.com/zangt2/387_final_phpoc/blob/main/graphs/phpocdebugger/step3.png))
+After the above step, you should choose all .php files that you want to upload. You can upload all three files at this step, but it is only required to use "phpoc_shield_code__remote_game_php_.php" for now. 
+
 
 # Re-creation of an existing project (Game 1)
 In this section, we will run the giving project online. The step-by-step instruction is provided. 
 
 ## connect the sensor to PHPoC
-Open Arduino IDE 1.8.14. Download the "387_Selina_arduino_code.ino" and use Arduino ID to compile and run it. The demonstration picture is:
+Built the following circuit:
+Note that you have to connect to the same ports on Arduino as shown in the picture. 
+Open Arduino IDE 1.8.14. Download the "387_Selina_arduino_code.ino" and use Arduino ID to compile and run it. 
+Open serial printer on Arduino, and you will see the address that we need for now. 
+Connect your device to the wifi that we set before, type the address given in Arduino Serial Printer, and add "/+ the game file you want to use". 
+For the existing project, it should be "192.168.0.1/phpoc_shield_code__remote_game_php_.php". Then, you need to hit the connection button on the screen. After it states from "connecting" to "connected", you can start the game. If it says "connection closed", check your Arduino connection. If it shows a blank page without any game image, it means there is something wrong with the .php file that you uploaded, please check if you have changed things. 
 
 # Edition to create a new game:
+Use the same circuit as above and use the same .ino code in Arduino. The only difference is that you need to upload the file "phpoc_edited_game.php" and when you open the browser, you need to type "192.168.0.1/phpoc_edited_game.php".   
 
 # Build another new game:
-
-# Conclusion
+Use the same circuit as above and use the same .ino code in Arduino. The only difference is that you need to upload the file "new_game.php" and when you open the browser, you need to type "192.168.0.1/new_game.php".   
 
 # failed attempts
+During this project, besides the successful attempts that I made here, I also tried other things. The main two branches that I failed are listed below: 
+
+1. write PHPoC library on my own
+
+2. use PS4 controllers to control the game
 
 # Demonstration Link:
 https://www.youtube.com/watch?v=sGPNvT0oH4Y
