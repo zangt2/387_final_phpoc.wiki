@@ -77,7 +77,7 @@ You can see that I have already made a change to the wifi, so the name is now "g
 It should look like a normal wifi connection. 
 
 Go to "192.168.0.1" in your browser now.
-![browser](https://github.com/zangt2/387_final_phpoc/blob/main/graphs/setupwifi/step3.PNG){ width: 200px; }
+![browser](https://github.com/zangt2/387_final_phpoc/blob/main/graphs/setupwifi/step3.PNG)
 
 
 Go to setting page:
