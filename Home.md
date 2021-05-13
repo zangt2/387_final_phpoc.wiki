@@ -52,23 +52,30 @@ The second game that I created is more original. This is a one-player game, and 
 In this section, we will connect the PHPoc Shield to Arduino, set the internet information, and try to upload the existing code the PHPoC shield. Each step is easy but essential, failing to follow might cause unknown errors during the latter operations. 
 
 ## connect the PHPoC Shield to Arduino
+
 You need to first connect the PHPoC Shield to Arduino. The demonstration picture is:
+![Arduino connected to shield](https://github.com/zangt2/387_final_phpoc/blob/main/graphs/phpoc_to_arduino.jpg)
 
-## connect your Arduino to your computer (supplying it with power). The demonstration picture is:
+connect your Arduino to your computer (supplying it with power). The demonstration picture is:
+![PC connect (arduino)](https://github.com/zangt2/387_final_phpoc/blob/main/graphs/connect_to_PC_arduino.jpg)
 
-## connect your shield to your computer. The demonstration picture is:
+connect your shield to your computer. The demonstration picture is:
+![PC connect (shield)](https://github.com/zangt2/387_final_phpoc/blob/main/graphs/connect_to_PC_shield.jpg)
 
-## put the USB wifi (comes with the package) on the PHPoc Shield. The demonstration picture is:
+put the USB wifi (comes with the package) on the PHPoc Shield. The demonstration picture is:
+![wifi USB connection](https://github.com/zangt2/387_final_phpoc/blob/main/graphs/wifi_connect.jpg)
 
-## push the setup button once. The demonstration picture is:
+push the setup button once. The demonstration picture is:
+![press setup button](https://github.com/zangt2/387_final_phpoc/blob/main/graphs/set_up_button.jpg)
 
-## connect to the wifi with your phone. The wifi should start with PHPoC. The demonstration picture is:
+connect to the wifi with your phone. The wifi should start with PHPoC. The demonstration picture is:
 
-## change the name and password. The demonstration picture is:
+change the name and password. The demonstration picture is:
 
-## download PHPoC debugger. The demonstration picture is:
+## download PHPoC debugger. 
+The demonstration picture is:
 
-## Connect the PHPoC debugger to your PHPoC shield:
+Connect the PHPoC debugger to your PHPoC shield:
 
 ## Upload the existing files
 for this run, we will upload the file with the name "phpoc_shield_code__remote_game_php_.php". The demonstration picture is:
