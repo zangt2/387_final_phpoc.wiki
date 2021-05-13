@@ -69,8 +69,24 @@ push the setup button once. The demonstration picture is:
 ![press setup button](https://github.com/zangt2/387_final_phpoc/blob/main/graphs/set_up_button.jpg)
 
 connect to the wifi with your phone. The wifi should start with PHPoC. The demonstration picture is:
+![set up wifi connect to it](https://github.com/zangt2/387_final_phpoc/blob/main/graphs/setupwifi/step1.PNG)
 
-change the name and password. The demonstration picture is:
+You can see that I have already made a change to the wifi, so the name is now "game_phpoc". You need now connect to it
+![Already connected](https://github.com/zangt2/387_final_phpoc/blob/main/graphs/setupwifi/step2.PNG)
+
+It should look like a normal wifi connection. 
+
+Go to "192.168.0.1" in your browser now.
+![browser](https://github.com/zangt2/387_final_phpoc/blob/main/graphs/setupwifi/step3.PNG){ width: 200px; }
+
+
+Go to setting page:
+![Setting page](https://github.com/zangt2/387_final_phpoc/blob/main/graphs/setupwifi/step4.PNG)
+
+Click NETWORK
+![NetWork](https://github.com/zangt2/387_final_phpoc/blob/main/graphs/setupwifi/step5.PNG)
+
+change the name and password. The name is at "SSID" and the password is at "Shared Key"
 
 ## download PHPoC debugger. 
 The demonstration picture is:
