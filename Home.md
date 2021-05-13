@@ -8,6 +8,7 @@ I will then walk you through how you can rebuild this project, including the Ard
 PHPoC Shield 2 (P4S-348 R2) can connect Arduino to the internet. It looks like a "hat" on Arduino since it has 32 needles sticking out and goes into the 32 I/O's of Arduino perfectly. This is a schematic of how the Arduino and the PHPoC Shield 2 connected: 
 PHPoC Shield 2 allows users to use the NET remotely (wifi) and locally (Ethernet). It has (list all I/O names)...The demonstration graph is presented: 
 PHPoC Shield 2 has an SPI interface and uses it to communicate with Arduino. It is also equipped with an embedded Web server, WebSocket server, and a PHPoC interpreter. This project will be largely built on WebSocket Server. The WebSocket Server makes it possible for us to create real-time controlled games in this project. It is also embedded with applications that allow us to initiate and change the web settings before implementation. 
+After purchasing, the company should also send you a USB wifi part in the package. The picture is as followed: 
 
 # Introduction of this project:
 The original proposal of this project is to use PHPoC shield 2 to achieve gaming purposes on any smart device that can connect to wifi. To start, I will calibration the PHPoc shield 2 (connected on Arduino) to create a wifi connection when provided power. After calibration, the name and the password should both be personalized and it should be able to be seen on any smart device. Secondly, I will get access to the embedded codes on the PHPoc shield 2 chip using _phpoc debugger_. After, I will upload an existing program. After writing Arduino code and the circuit to connect the output of the sensors (four buttons) to phpoc shield, it should be able to run the gaming program on any device with a wifi connection. After the successful implementation, I will create two more games using javascript and upload them to the PHPoC shield. 
@@ -21,7 +22,25 @@ The first game I created is largely based on the original game. I edited the cod
 ## The second game:
 The second game that I created is more original. This is a one-player game, and the player's goal is to control the ball and make sure it does not touch any bricks that keep falling down. Originally, the player will see a red ball in the middle of the screen, the seven bricks are in the air. The bricks will fall at a constant speed. Every time a brick reaches the bottom of the screen, the player will get a +1 in their score since they successfully avoided the brick until it disappears. Also, when a brick disappears, a new brick will appear at the top, and the position is random. Every time the player gets 10 points, he/she will gain +1 at the level, meaning that the bricks will speed up a little. The ball's speed will be incremented as well since the goal is to challenge the reflection speed of the player rather than making the game impossible. Every time the player is hit by a brick, the score will be zero, the player will lose one life, and the level will be down by one (unless the level is one already). If the player loses all his "lives" (he/she originally has 10 lives), he will go back to level one, having zero scores, and re-gain his/her ten lives. If the ball hits the edge of the screen, the player will be bounced back a little and will not be able to move further. The demonstration is posted: 
 
-# Implementation and calibration of PHPoc Shield
+# Implementation and calibration of PHPoC Shield
+In this section, we will connect the PHPoc Shield to Arduino, set the internet information, and try to upload the existing code the PHPoC shield. Each step is easy but essential, failing to follow might cause unknown errors during the latter operations. 
+
+## connect the PHPoC Shield to Arduino
+You need to first connect the PHPoC Shield to Arduino. The demonstration picture is:
+
+## connect your Arduino to your computer (supplying it with power). The demonstration picture is:
+
+## put the USB wifi (comes with the package) on the PHPoc Shield. The demonstration picture is:
+
+## push the setup button once
+
+## connect to the wifi with your phone
+
+## change the name and password 
+
+## download PHPoC debugger
+
+##
 
 # Re-creation of an existing project (Game 1)
 
@@ -38,3 +57,5 @@ https://www.youtube.com/watch?v=sGPNvT0oH4Y
 
 # Referrence: 
 1. https://www.phpoc.com/phpoc_shield.php
+2. https://www.phpoc.com/support/manual/p4s-347_user_manual/contents.php?id=network_first_setup
+3. https://create.arduino.cc/projecthub/khanhhs/arduino-web-based-two-player-game-584daa
